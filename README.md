@@ -2,6 +2,10 @@
 
 一个面向小学 1–6 年级的数学计算练习小项目。零依赖、纯静态，双击 `index.html` 就能玩；题目、解析、进度和鼓励记录都在本地完成，不需要注册，也不需要联网。
 
+**在线体验：** <https://zym833.github.io/math-planet/>
+
+**GitHub：** <https://github.com/zym833/math-planet>
+
 ![数学小星球首页](shots/preview-home.png)
 
 ## 打开方式
@@ -12,9 +16,10 @@
 
 ### 分享给别人
 
+- **公网链接：** 直接发送 <https://zym833.github.io/math-planet/>。页面由 GitHub Pages 托管，打开即可玩，不需要安装。
 - **只发一个文件：** 发送 `dist/数学小星球.html`。它已经把样式和脚本全部打包进去，对方双击用浏览器打开即可，不需要解压，也不需要联网。
 - **发送完整项目：** 发送 `dist/math-planet-share.zip`。对方解压后双击 `start.bat` 或 `index.html`。
-- **生成公网链接：** 打开 [Netlify Drop](https://app.netlify.com/drop)，把 `dist/site` 文件夹拖进去，几秒后会得到一个 `https://...` 链接。这个文件夹里只有一个 `index.html`，专门用于部署。链接生成后，把网址发给别人即可。
+- **其他静态托管：** 打开 [Netlify Drop](https://app.netlify.com/drop)，把 `dist/site` 文件夹拖进去，也会得到一个公网链接。
 - 当前电脑上的 `file:///D:/...` 地址只在本机有效，不能直接把地址栏里的路径发给别人。
 
 ## 功能
