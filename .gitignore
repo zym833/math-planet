@@ -1,0 +1,10 @@
+# 本地浏览器测试配置
+.edge-*/
+.edge-test/
+.edge-cdp/
+.edge-cdp2/
+
+# 系统与编辑器杂项
+.DS_Store
+Thumbs.db
+*.log
